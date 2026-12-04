@@ -1,5 +1,6 @@
 ## Hi there 👋
 
+[![My 2026 GitHub Wrapped](https://git-wrapped.com/api/github/wrapped-card?username=wewefuma&theme=0)](https://git-wrapped.com/profiles/wewefuma)
 <!--
 **wewefuma/wewefuma** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
